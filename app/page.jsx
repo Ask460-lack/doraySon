@@ -1,22 +1,19 @@
-import React from 'react'
-import Photos from './components/Photos'
-import Doray from './components/Doray'
-import Hakkimizda from './components/Hakkımızda'
-import Ulasim from './components/Ulasim'
-import Ara from './components/Ara'
+import React from "react";
 
+import Photos from "./components/Photos";
+import Doray from "./components/Doray";
+import Hakkimizda from "./components/Hakkımızda";
+import Ara from "./components/Ara";
+import Ulasim from "./components/Ulasim";
 
-
-function page() {
+export default function HomePage() {
   return (
-    <div> 
-      <Photos/>
-      <Doray/>
-      <Hakkimizda/>
-      <Ara/>
-      <Ulasim/>
-    </div>
-  )
+    <>
+      <Photos />
+      <Doray />
+      <Hakkimizda />
+      <Ara />
+      <Ulasim />
+    </>
+  );
 }
-
-export default page
